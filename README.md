@@ -2,6 +2,18 @@
 
 Practice Japanese vocabulary with spoken examples across numbers, family members, colors and phrases.
 
+## Screen previews
+
+These previews were reconstructed from the Flutter widgets and bundled assets. Spacing and typography may differ on a device.
+
+| [Categories](lib/screens/HomeScreen.dart) | [Numbers](lib/screens/NumbersScreen.dart) | [Family Members](lib/screens/FamilyMembersScreen.dart) |
+| :---: | :---: | :---: |
+| <img src="docs/screens/homescreen.png" width="235" alt="Categories"> | <img src="docs/screens/numbersscreen.png" width="235" alt="Numbers"> | <img src="docs/screens/familymembersscreen.png" width="235" alt="Family Members"> |
+
+| [Colors](lib/screens/ColorsScreen.dart) | [Phrases](lib/screens/PhrasesScreen.dart) |
+| :---: | :---: |
+| <img src="docs/screens/colorsscreen.png" width="235" alt="Colors"> | <img src="docs/screens/phrasesscreen.png" width="235" alt="Phrases"> |
+
 ## How it works
 
 The home screen opens a category. Its entries pair text with asset paths, and the shared item widget hands the selected sound to an audio player. The audio ships with the app.
