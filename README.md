@@ -1,16 +1,22 @@
-# toku
+# Toku language practice
 
-Simple Flutter App For Japanese Language
+Practice Japanese vocabulary with spoken examples across numbers, family members, colors and phrases.
 
-## Getting Started
+## How it works
 
-This project is a starting point for a Flutter application.
+The home screen opens a category. Its entries pair text with asset paths, and the shared item widget hands the selected sound to an audio player. The audio ships with the app.
 
-A few resources to get you started if this is your first Flutter project:
+**Flutter / Dart** · [HomeScreen.dart](lib/screens/HomeScreen.dart) · [NumbersScreen.dart](lib/screens/NumbersScreen.dart) · [ItemModel.dart](lib/models/ItemModel.dart) · [Item.dart](lib/components/Item.dart)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Run locally
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Use a Flutter release that bundles Dart `>=3.3.0 <4.0.0`, as specified in [pubspec.yaml](pubspec.yaml). Run these commands from the project root with an emulator or device connected.
+
+```sh
+flutter pub get
+flutter run
+```
+
+## Try it
+
+Open Numbers and play two different entries, then try Phrases in airplane mode. When adding a word, check the asset path against pubspec.yaml.
